@@ -1,0 +1,26 @@
+# Ambiente virtual
+.venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Variáveis de ambiente
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Dados locais do AuditMaster
+data/chrome-profile/
+
+# Arquivos baixados
+downloads/
+
+# Logs
+logs/
